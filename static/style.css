@@ -1,0 +1,75 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Page background */
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #e6d9ff, #cdb4f6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card container */
+.container {
+    background: #ffffff;
+    padding: 32px 40px;
+    border-radius: 14px;
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+    box-shadow: 0px 12px 35px rgba(128, 90, 213, 0.25);
+}
+
+/* Heading */
+.container h2 {
+    margin-bottom: 22px;
+    color: #5b3fa4;
+    font-weight: 600;
+}
+
+/* Input field */
+.container input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 16px;
+    border-radius: 8px;
+    border: 1px solid #d6c9f0;
+    font-size: 15px;
+    outline: none;
+}
+
+.container input[type="text"]:focus {
+    border-color: #9f7aea;
+    box-shadow: 0 0 6px rgba(159, 122, 234, 0.4);
+}
+
+/* Button */
+.container button {
+    width: 100%;
+    padding: 12px;
+    background: #9f7aea;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.container button:hover {
+    background: #805ad5;
+}
+
+/* Message text */
+.message {
+    margin-top: 20px;
+    font-size: 16px;
+    color: #4a3b75;
+    font-weight: 500;
+}
